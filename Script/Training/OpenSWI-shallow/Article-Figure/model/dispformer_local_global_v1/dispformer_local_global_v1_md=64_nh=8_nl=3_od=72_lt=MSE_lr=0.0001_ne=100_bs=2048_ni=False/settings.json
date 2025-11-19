@@ -1,0 +1,59 @@
+{
+    "data": {
+        "input_data_path": "/home/bingxing2/ailab/scxlab0055/project/04_Inversion/SurfWaveInv/OpenSWI/Datasets/OpenSWI/Datasets/OpenSWI-shallow/0.2-10s-Aug/FlatVelA_disp.npz",
+        "target_data_path": "/home/bingxing2/ailab/scxlab0055/project/04_Inversion/SurfWaveInv/OpenSWI/Datasets/OpenSWI/Datasets/OpenSWI-shallow/0.2-10s-Aug/FlatVelA_model.npz",
+        "train": true,
+        "interp_layer": false,
+        "interp_layer_thickness": 0.04,
+        "interp_layer_number": 70,
+        "interp_kind": "nearest",
+        "layer_used_range": [
+            0,
+            0
+        ],
+        "normalize_input_data": false,
+        "aug_train_data": true,
+        "aug_noise_level": 0.02,
+        "aug_random_mask_ratio": 0.05,
+        "aug_max_masking_length": 30,
+        "aug_remove_group_ratio": 1,
+        "aug_remove_phase_ratio": 0,
+        "aug_varylength": true,
+        "aug_varylength_start_range": [
+            0,
+            10
+        ],
+        "aug_varylength_min_length": 20,
+        "aug_varylength_c1": 0.333333,
+        "aug_varylength_c2": 0.5,
+        "aug_varylength_c3": 0.5,
+        "random_seed": 1234,
+        "batch_size": 2048,
+        "num_workers": 24
+    },
+    "model": {
+        "model_name": "dispformer_local_global_v1",
+        "output_dim": 72,
+        "scale_factor": 4.5,
+        "seq_length": 100,
+        "init_features": 256,
+        "num_layers": 3,
+        "num_heads": 8,
+        "model_dim": 64
+    },
+    "training": {
+        "checkpoints_path": "/home/bingxing2/ailab/scxlab0055/project/04_Inversion/SurfWaveInv/OpenSWI/Script/Training/OpenSWI-shallow/checkpoints/v4",
+        "results_path": "",
+        "loss_type": "MSE",
+        "num_epochs": 100,
+        "lr": 0.0001,
+        "early_stopping_flag": true,
+        "early_stopping_patience": 30,
+        "scheduler_method": "steplr+warmup",
+        "warmup_ratio": 0.1,
+        "step_size": 100,
+        "gamma": 0.75,
+        "save_epochs": 200,
+        "device": "cuda:0"
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "data": {
+        "input_data_path": "",
+        "target_data_path": "",
+        "train": true,
+        "interp_layer": false,
+        "interp_layer_thickness": 0,
+        "interp_layer_number": 0,
+        "interp_kind": "nearest",
+        "layer_used_range": [
+            0,
+            0
+        ],
+        "normalize_input_data": false,
+        "aug_train_data": true,
+        "aug_noise_level": 0.02,
+        "aug_random_mask_ratio": 0.1,
+        "aug_max_masking_length": 50,
+        "aug_remove_group_ratio": 0.05,
+        "aug_remove_phase_ratio": 0.05,
+        "aug_varylength": true,
+        "aug_varylength_start_range": [
+            0,
+            50
+        ],
+        "aug_varylength_min_length": 105,
+        "aug_varylength_c1": 0.333333,
+        "aug_varylength_c2": 0.5,
+        "aug_varylength_c3": 0.8,
+        "random_seed": 1234,
+        "batch_size": 512,
+        "num_workers": 24
+    },
+    "model": {
+        "model_name": "dispformer_local_global_v1",
+        "output_dim": 301,
+        "scale_factor": 5,
+        "seq_length": 300,
+        "init_features": 256,
+        "num_layers": 3,
+        "num_heads": 8,
+        "model_dim": 128
+    },
+    "training": {
+        "checkpoints_path": "/home/bingxing2/ailab/scxlab0055/project/04_Inversion/SurfWaveInv/OpenSWI/Script/Training/OpenSWI-deep/checkpoints/v4",
+        "results_path": "",
+        "loss_type": "MSE",
+        "early_stopping_flag": true,
+        "early_stopping_patience": 100,
+        "num_epochs": 1000,
+        "lr": 0.0001,
+        "scheduler_method": "steplr+warmup",
+        "warmup_ratio": 0.01,
+        "step_size": 500,
+        "gamma": 0.75,
+        "save_epochs": 5000,
+        "device": "cuda:1"
+    }
+}
