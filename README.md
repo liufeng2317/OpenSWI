@@ -32,6 +32,12 @@
 
 ----
 
+## 🔥 News
+
+* **2026-12 — OpenSWI v2.0** on [Hugging Face](https://huggingface.co/datasets/LiuFeng2317/OpenSWI): Rayleigh and Love dispersion labels, **modes 0–3**, phase and group velocity, for all 27,065,002 models of OpenSWI-shallow and OpenSWI-deep (computed with CPS 3.30; deep models on a spherical earth). The files are compact `.npz.xz`, read with [`openswi.py`](https://huggingface.co/datasets/LiuFeng2317/OpenSWI/blob/main/openswi.py). Version 1.0 (Rayleigh mode 0, `.npz`) stays available as the tag [`v1.0`](https://huggingface.co/datasets/LiuFeng2317/OpenSWI/tree/v1.0). See the [dataset card](https://huggingface.co/datasets/LiuFeng2317/OpenSWI) for details.
+
+----
+
 ## 📊 [Datasets](https://huggingface.co/datasets/LiuFeng2317/OpenSWI)
 **More Details of the OpenSWI Datasets can be found at huggingface** ([OpenSWI Huggingface](https://huggingface.co/datasets/LiuFeng2317/OpenSWI))
 * [**OpenSWI-Shallow**](https://huggingface.co/datasets/LiuFeng2317/OpenSWI/tree/main/Datasets/OpenSWI-shallow/0.2-10s-Aug): 1D velocity profiles derived from 2D velocity models (OpenFWI dataset), paired with corresponding surface wave dispersion curves.
@@ -50,144 +56,141 @@
 </tr>
 </thead>
 <tbody>
-
 <tr>
   <td rowspan="5"><a href="https://huggingface.co/datasets/LiuFeng2317/OpenSWI/tree/main/Datasets/OpenSWI-shallow/0.2-10s-Aug">OpenSWI-shallow</a></td>
   <td>OpenFWI-FlatVelA</td>
-  <td>0.1-10 s</td>
+  <td>0.2-10 s</td>
   <td>0-2.8 km / 0.04 km</td>
-  <td>30,000 x 4 x 70</td>
+  <td>29,379 x 4 x 70</td>
   <td>1,490,415 x 4 x 70</td>
 </tr>
 <tr>
   <td>OpenFWI-Flat-FaultA</td>
-  <td>0.1-10 s</td>
+  <td>0.2-10 s</td>
   <td>0-2.8 km / 0.04 km</td>
-  <td>292,941 x 4 x 70</td>
+  <td>292,933 x 4 x 70</td>
   <td>2,925,151 x 4 x 70</td>
 </tr>
 <tr>
   <td>OpenFWI-CurveVel</td>
-  <td>0.1-10 s</td>
+  <td>0.2-10 s</td>
   <td>0-2.8 km / 0.04 km</td>
-  <td>295,773 x 4 x 70</td>
+  <td>295,751 x 4 x 70</td>
   <td>2,952,975 x 4 x 70</td>
 </tr>
 <tr>
   <td>OpenFWI-Fold-Fault</td>
-  <td>0.1-10 s</td>
+  <td>0.2-10 s</td>
   <td>0-2.8 km / 0.04 km</td>
-  <td>537,774 x 4 x 70</td>
+  <td>537,751 x 4 x 70</td>
   <td>5,369,692 x 4 x 70</td>
 </tr>
 <tr>
   <td>OpenFWI-StyleA</td>
-  <td>0.1-10 s</td>
+  <td>0.2-10 s</td>
   <td>0-2.8 km / 0.04 km</td>
-  <td>2,344,958 x 4 x 70</td>
+  <td>2,338,248 x 4 x 70</td>
   <td>9,345,103 x 4 x 70</td>
 </tr>
-
 <tr>
   <td rowspan="14"><a href="https://huggingface.co/datasets/LiuFeng2317/OpenSWI/tree/main/Datasets/OpenSWI-deep/1s-100s-Aug">OpenSWI-deep</a></td>
   <td>LITHO1.0</td>
   <td>1-100 s</td>
   <td>0-300 km / 1.0 km</td>
-  <td>40,959 x 4 x 300</td>
+  <td>40,962 x 4 x 301</td>
   <td>245,771 x 4 x 301</td>
 </tr>
 <tr>
   <td>USTClitho1.0</td>
   <td>1-100 s</td>
   <td>0-300 km / 1.0 km</td>
-  <td>9,125 x 4 x 300</td>
+  <td>9,125 x 4 x 301</td>
   <td>54,750 x 4 x 301</td>
 </tr>
 <tr>
   <td>Central-and-Western US</td>
   <td>1-100 s</td>
   <td>0-300 km / 1.0 km</td>
-  <td>6,803 x 4 x 300</td>
+  <td>6,803 x 4 x 301</td>
   <td>40,818 x 4 x 301</td>
 </tr>
 <tr>
   <td>Continental China</td>
   <td>1-100 s</td>
   <td>0-300 km / 1.0 km</td>
-  <td>4,516 x 4 x 300</td>
+  <td>4,516 x 4 x 301</td>
   <td>27,096 x 4 x 301</td>
 </tr>
 <tr>
   <td>US Upper-Mantle</td>
   <td>1-100 s</td>
   <td>0-300 km / 1.0 km</td>
-  <td>3,678 x 4 x 300</td>
+  <td>3,678 x 4 x 301</td>
   <td>22,061 x 4 x 301</td>
 </tr>
 <tr>
   <td>EUcrust</td>
   <td>1-100 s</td>
   <td>0-300 km / 1.0 km</td>
-  <td>43,520 x 4 x 300</td>
+  <td>43,520 x 4 x 301</td>
   <td>261,155 x 4 x 301</td>
 </tr>
 <tr>
   <td>Alaska</td>
   <td>1-100 s</td>
   <td>0-300 km / 1.0 km</td>
-  <td>19,408 x 4 x 300</td>
+  <td>19,408 x 4 x 301</td>
   <td>116,448 x 4 x 301</td>
 </tr>
 <tr>
   <td>CSEM-Europe</td>
   <td>1-100 s</td>
   <td>0-300 km / 1.0 km</td>
-  <td>21,931 x 4 x 300</td>
+  <td>21,931 x 4 x 301</td>
   <td>131,586 x 4 x 301</td>
 </tr>
 <tr>
   <td>CSEM-Eastmed</td>
   <td>1-100 s</td>
   <td>0-300 km / 1.0 km</td>
-  <td>12,782 x 4 x 300</td>
+  <td>12,782 x 4 x 301</td>
   <td>76,692 x 4 x 301</td>
 </tr>
 <tr>
   <td>CSEM-Iberian</td>
   <td>1-100 s</td>
   <td>0-300 km / 1.0 km</td>
-  <td>9,102 x 4 x 300</td>
+  <td>9,102 x 4 x 301</td>
   <td>54,612 x 4 x 301</td>
 </tr>
 <tr>
   <td>CSEM-South Atlantic</td>
   <td>1-100 s</td>
   <td>0-300 km / 1.0 km</td>
-  <td>7,371 x 4 x 300</td>
+  <td>7,371 x 4 x 301</td>
   <td>44,226 x 4 x 301</td>
 </tr>
 <tr>
   <td>CSEM-North Atlantic</td>
   <td>1-100 s</td>
   <td>0-300 km / 1.0 km</td>
-  <td>14,541 x 4 x 300</td>
+  <td>14,541 x 4 x 301</td>
   <td>87,246 x 4 x 301</td>
 </tr>
 <tr>
   <td>CSEM-Japan</td>
   <td>1-100 s</td>
   <td>0-300 km / 1.0 km</td>
-  <td>14,641 x 4 x 300</td>
+  <td>14,641 x 4 x 301</td>
   <td>87,846 x 4 x 301</td>
 </tr>
 <tr>
   <td>CSEM-Astralasia</td>
   <td>1-100 s</td>
   <td>0-300 km / 1.0 km</td>
-  <td>4,131 x 4 x 300</td>
+  <td>4,131 x 4 x 301</td>
   <td>24,786 x 4 x 301</td>
 </tr>
-
 <tr>
   <td rowspan="2"><a href="https://huggingface.co/datasets/LiuFeng2317/OpenSWI/tree/main/Datasets/OpenSWI-real/">OpenSWI-real</a></td>
   <td><a href="https://huggingface.co/datasets/LiuFeng2317/OpenSWI/tree/main/Datasets/OpenSWI-real/LongBeach">LongBeach</a></td>
@@ -203,9 +206,10 @@
   <td>12,901 x 4 x 120</td>
   <td>-</td>
 </tr>
-
 </tbody>
 </table>
+
+> Numbers of models and array shapes are those of the files (v2.0 corrects a few entries of the v1.0 table: six model counts, 301 instead of 300 depth rows for deep Base, and 0.2 instead of 0.1 s for shallow).
 
 ----
 
@@ -445,6 +449,9 @@ The package for training a deep learning model for Surface Wave Inversion can be
 ---
 
 ### 📚 Training Example
+
+> The example reads the v1.0 files (`<source>_model.npz`, `<source>_disp.npz`): download them with `huggingface_hub.snapshot_download("LiuFeng2317/OpenSWI", repo_type="dataset", revision="v1.0")`. The v2.0 files are read with `openswi.py` (see the [dataset card](https://huggingface.co/datasets/LiuFeng2317/OpenSWI)).
+
 ```python
 import torch
 from torch.utils.data import ConcatDataset, Dataset, DataLoader, random_split
